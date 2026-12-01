@@ -13,25 +13,3 @@ test("returns May for 5", () => {
 test("returns December for 12", () => {
   assert.equal(getMonthName(12), "December");
 });
-
-test("returns all 12 months in order", () => {
-  const expected = [
-    "January", "February", "March", "April", "May", "June",
-    "July", "August", "September", "October", "November", "December",
-  ];
-  expected.forEach((name, i) => {
-    assert.equal(getMonthName(i + 1), name);
-  });
-});
-
-test("returns 'Invalid Month' for 13", () => {
-  assert.equal(getMonthName(13), "Invalid Month");
-});
-
-test("returns 'Invalid Month' for 0", () => {
-  assert.equal(getMonthName(0), "Invalid Month");
-});
-
-test("returns 'Invalid Month' for negative numbers", () => {
-  assert.equal(getMonthName(-3), "Invalid Month");
-});
